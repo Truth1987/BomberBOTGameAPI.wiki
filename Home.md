@@ -1,4 +1,4 @@
-Welcome to the BomberBOTGameAPI wiki!
+# Welcome to the BomberBOTGameAPI wiki!
 
 ## API:
 
