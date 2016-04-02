@@ -3,7 +3,7 @@
 ## API:
 
 
-### 0. new BomberGameBOTAPI(inputID, inputPW)
+### 0. new BomberGameBOTAPI(ID, Password)
 
 This API will return the message you input.
 
@@ -11,7 +11,7 @@ This API will return the message you input.
       
    String ID: **Id**
 
-   String ID: **Password**
+   String Password: **Password**
 
 ### 1. String echo(String Message);
 
