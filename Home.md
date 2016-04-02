@@ -2,6 +2,17 @@
 
 ## API:
 
+
+### 0. new BomberGameBOTAPI(inputID, inputPW)
+
+This API will return the message you input.
+
+* Input
+      
+   String ID: **Id**
+
+   String ID: **Password**
+
 ### 1. String echo(String Message);
 
 This API will return the message you input.
@@ -14,16 +25,10 @@ This API will return the message you input.
 
       Return value: **the return message**
 
-### 2. int match(String ID, String Password);
+### 2. int match();
 This API will login or register, then into pair pool match your new opponent.
 
 This API return at pair success! your can use getMap() to get the game map
-
-* Input
-      
-   String ID: **Id**
-
-   String ID: **Password**
 
 * Output
 
